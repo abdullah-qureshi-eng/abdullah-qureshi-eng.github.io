@@ -323,3 +323,21 @@ main { display: block; }
   .nav-wrap { justify-content: center; text-align: center; }
   .site-nav ul { justify-content: center; }
 }
+
+/* Purpose, highlights and references */
+.section.purpose { padding: 1.4rem 0; background: #fff; border-bottom: 1px solid var(--line); }
+.purpose-text { margin: 0; font-size: 1.08rem; max-width: 900px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.4rem; }
+.stat { background: var(--navy); color: #e8e3d4; border-radius: var(--radius); padding: 1.1rem 1.2rem; }
+.stat .num { display: block; font-family: "Montserrat", Arial, sans-serif; font-weight: 700; font-size: 2rem; color: var(--gold); line-height: 1.1; }
+.stat .lbl { font-size: 0.95rem; }
+.toc-card.shot { padding: 0 0 1rem; overflow: hidden; }
+.toc-card.shot img { width: 100%; height: 170px; object-fit: cover; object-position: top; margin-bottom: 0.8rem; border-bottom: 1px solid var(--line); }
+.toc-card.shot strong, .toc-card.shot span { display: block; padding: 0 1.1rem; }
+.refs p { padding-left: 2.2em; text-indent: -2.2em; margin: 0 0 0.6rem; }
+
+/* Goal connections and critiques */
+.connect { margin: 0.7rem 0 0; padding: 0.6rem 0.9rem; background: #eef1f8; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0; font-size: 0.97rem; }
+.critique { margin-top: 0.9rem; padding: 0.9rem 1.1rem; background: #fff; border: 1px dashed var(--gold); border-radius: 8px; font-size: 0.97rem; }
+.critique-title { font-family: "Montserrat", Arial, sans-serif; font-weight: 700; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.8rem; margin-bottom: 0.4rem; }
+.critique p { margin: 0.35rem 0; }
